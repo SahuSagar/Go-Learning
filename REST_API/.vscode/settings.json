@@ -1,0 +1,6 @@
+{
+    // map `cmd` folder to Go icon in Material Icon Theme
+    "material-icon-theme.folders.associations": {
+        "cmd": "go"
+    }
+}
